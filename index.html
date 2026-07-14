@@ -375,12 +375,11 @@
 const GROQ_API_KEY = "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";
 const GROQ_MODEL = "openai/gpt-oss-120b"; // fast + strong; swap to "openai/gpt-oss-20b" for a lighter/cheaper option
 
-// Optional: point this at a published Google Sheet to make the data truly
-// "live" over the network instead of the bundled snapshot below.
-// In Google Sheets: File -> Share -> Publish to web -> choose the sheet ->
-// CSV -> copy the link and paste it here. Leave blank to use the bundled
-// snapshot (the real data from your uploaded file), which always works.
-const GOOGLE_SHEET_CSV_URL = "";
+// Live Google Sheet: Meadow Vet Care — Services (Session 7 MCP demo).
+// Sheet must stay shared as "Anyone with the link can view" (no "Publish to
+// web" step needed) for this CSV endpoint to be reachable from the browser.
+// Falls back to the bundled snapshot below if the live fetch ever fails.
+const GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1JhSODtviGHzXru6Eb5MhfXfVIF5vtJk3pclzzv7j2l4/gviz/tq?tqx=out:csv&gid=1277715587";
 
 /* =========================================================================
    DATA
